@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Описание.md",
+                "file": "Readme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Описание"
+              "title": "Readme"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "конспекты/1. Вычислительная платформа.md",
+                "file": "Readme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. Вычислительная платформа"
+              "title": "Readme"
             }
           }
         ],
@@ -125,7 +125,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "конспекты/1. Вычислительная платформа.md",
+                "file": "Readme.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -135,7 +135,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки для 1. Вычислительная платформа"
+              "title": "Обратные ссылки для Readme"
             }
           },
           {
@@ -144,12 +144,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "конспекты/1. Вычислительная платформа.md",
+                "file": "Readme.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из 1. Вычислительная платформа"
+              "title": "Исходящие ссылки из Readme"
             }
           },
           {
@@ -187,13 +187,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "конспекты/1. Вычислительная платформа.md",
+                "file": "Readme.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Структура 1. Вычислительная платформа"
+              "title": "Структура Readme"
             }
           }
         ]
@@ -216,8 +216,8 @@
   },
   "active": "2f497d97729027a3",
   "lastOpenFiles": [
-    "Описание.md",
     "конспекты/1. Вычислительная платформа.md",
+    "Readme.md",
     "конспекты",
     "конспекты/Без названия",
     "Добро пожаловать.md"
